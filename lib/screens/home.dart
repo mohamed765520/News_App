@@ -9,7 +9,7 @@ import 'package:news_app/widgets/category_card.dart';
 import 'package:news_app/widgets/category_list_tile.dart';
 
 class HomeScreen extends StatefulWidget {
-  HomeScreen({super.key});
+  const HomeScreen({super.key});
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -20,23 +20,19 @@ class _HomeScreenState extends State<HomeScreen> {
     Category(
       name: 'Business',
       image:
-          'https://t3.ftcdn.net/jpg/04/40/29/94/360_F_440299419_s4b12RfNDJvpplheVDmKdhFGJiHlAYNs.jpg',
-    ),
+          'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTydcZQmEqDq6ug3pbk_-1U6U1H0jIpnoT9Dw&s' ),
     Category(
       name: 'Entertainment',
       image:
-          'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy1_-CtaHKfJ4P5lrBXGx0OmVKg5EwqQKovg&s',
-    ),
+        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4X7Do--srgBMcrqKYhIek9WQZxiKwulyB_Q&s'),
     Category(
       name: 'General',
       image:
-          'https://media.gettyimages.com/id/1697748501/photo/retiring-chairman-of-the-joints-chiefs-army-general-mark-milley-reviews-the-troops-during-the.jpg?s=612x612&w=gi&k=20&c=lEHMB3vKjst71VVd1j9-LwUdbsYkZkAUmrSI7MJONRs=',
-    ),
+          'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfFNsqwod58IQrA8xSv3gAVsQl4CcfzqPOTQ&s'  ),
     Category(
       name: 'Health',
       image:
-          'https://t3.ftcdn.net/jpg/01/38/58/36/360_F_138583672_qcRVXRtLhbzXii7icj3F7mCBlrgYFhaw.jpg',
-    ),
+          'https://media.newyorker.com/photos/59095256019dfc3494e9de53/master/pass/gary-marcus-science.jpg' ),
     Category(
       name: 'Science',
       image:

@@ -21,7 +21,7 @@ class CategoryCard extends StatelessWidget {
         ),
         child: Center(
           child: Text(
-            '${category.name}',
+            category.name,
             style: TextStyle(color: Colors.pink, fontWeight: FontWeight.bold),
           ),
         ),

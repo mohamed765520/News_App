@@ -11,7 +11,7 @@ class NewsService {
   Future<List<ArticleModel>> getGeneralNews(String category) async {
     try {
       var response = await dio.get(
-        'https://newsapi.org/v2/everything?q=$category&sortBy=popularity&apiKey=2e59d1bd543e4cdbb4a8cd6f362281fd',
+        'https://newsapi.org/v2/everything?q=$category&sortBy=popularity&apiKey=a6dfa41d4b7f4504a39d758b9536178e',
       );
 
       Map<String, dynamic> jsonData = response.data;
